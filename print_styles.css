@@ -1,0 +1,133 @@
+/* Invoice Modal Specifics */
+.invoice-modal-content {
+    max-width: 600px;
+}
+
+.invoice-paper {
+    background: white;
+    color: #333;
+    padding: 2rem;
+    margin-top: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: 'Times New Roman', Times, serif;
+    /* Classic Invoice Look */
+}
+
+.invoice-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.invoice-logo {
+    max-height: 80px;
+    margin-bottom: 0.5rem;
+}
+
+.org-details h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+    color: #2c3e50;
+    text-transform: uppercase;
+}
+
+.divider {
+    border: 0;
+    border-top: 2px solid #333;
+    margin: 1rem 0;
+}
+
+.invoice-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.invoice-details .row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.25rem;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 3rem;
+}
+
+.invoice-table th {
+    border-bottom: 2px solid #333;
+    padding: 0.5rem;
+    text-align: left;
+    color: #333;
+}
+
+.invoice-table td {
+    padding: 0.75rem 0.5rem;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.total-row td {
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-top: 2px solid #333;
+    border-bottom: none;
+}
+
+.invoice-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 3rem;
+}
+
+.signature-box {
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 0.5rem;
+    width: 200px;
+}
+
+.modal-footer {
+    margin-top: 1.5rem;
+    text-align: right;
+}
+
+/* Helper to hide scrollbar in modal if needed */
+.invoice-preview {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+/* PRINT STYLES */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #printableInvoice,
+    #printableInvoice * {
+        visibility: visible;
+    }
+
+    #printableInvoice {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 2cm;
+        /* Standard margin */
+        border: none;
+        box-shadow: none;
+    }
+
+    /* Hide modal elements and background */
+    .modal {
+        position: absolute;
+        background: white;
+    }
+}

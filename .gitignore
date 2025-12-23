@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Database (in downloads folder, don't commit)
+*.db
+*.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
